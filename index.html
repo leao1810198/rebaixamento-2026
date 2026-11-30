@@ -4,98 +4,124 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brasileirão 2026 · Última rodada · Quem pode cair</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f4f5f7;--card:#fff;--ink:#14171c;--mute:#5d6673;--line:#e3e6ea;
-  --red:#d6342c;--redbg:#fdecea;--green:#1d8a4b;--greenbg:#e6f5ec;--amber:#b7791f;--amberbg:#fdf3df;--accent:#1f4fd8;
+  --bg:#07120c;--bg2:#0d1d14;--card:#102319;--card2:#14301f;--ink:#f2f7f3;--mute:#8fa89a;--line:#1f3a2a;
+  --red:#ff4d4d;--redbg:#3a1414;--green:#2ee57a;--greenbg:#0f3320;--amber:#ffc83d;--amberbg:#3a2d0a;--accent:#2ee57a;--blue:#4da3ff;
+  --disp:"Barlow Condensed","Arial Narrow","Roboto Condensed",Impact,sans-serif;
 }
-@media (prefers-color-scheme:dark){:root{
-  --bg:#0f1216;--card:#171b21;--ink:#eef1f5;--mute:#98a2b0;--line:#272d36;
-  --red:#ff6b61;--redbg:#2c1816;--green:#4cc582;--greenbg:#132519;--amber:#e8b24a;--amberbg:#2a2111;--accent:#7a9cff;
-}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
-h1{font-size:30px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
-h2{font-size:19px;margin:38px 0 14px;letter-spacing:-.01em}
-.sub{color:var(--mute);margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--mute)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Barlow,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 70px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 400px at 50% -10%,#1d5a35 0%,#0d2a1a 55%,#07120c 100%);border-bottom:3px solid var(--green)}
+.hero:before{content:"";position:absolute;inset:0;background:
+ repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 80px,transparent 80px 160px);pointer-events:none}
+.hero:after{content:"";position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border:2px solid rgba(255,255,255,.06);border-radius:50%;pointer-events:none}
+.hero .in{position:relative;max-width:1080px;margin:0 auto;padding:44px 18px 34px;text-align:center}
+.kicker{display:inline-block;background:var(--green);color:#04120a;font:800 13px var(--disp);letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:4px}
+h1{font:800 clamp(40px,8vw,78px)/.95 var(--disp);text-transform:uppercase;letter-spacing:.01em;margin:14px 0 8px}
+h1 span{color:var(--green)}
+.sub{color:#bcd2c4;margin:0;font-size:16px}
+.heroLogos{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:26px 0 8px}
+.heroLogos .hl{display:flex;flex-direction:column;align-items:center;gap:6px;font:700 14px var(--disp);letter-spacing:.08em;text-transform:uppercase;color:#d6e6dc}
+.heroLogos .ring{width:78px;height:78px;border-radius:50%;background:#fff;border:3px solid var(--red);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px rgba(255,77,77,.18)}
+.heroLogos .ring .logo{width:54px;height:54px}
+.count{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.count div{background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:10px;padding:8px 16px;min-width:78px}
+.count b{display:block;font:800 36px/1 var(--disp);color:var(--green)}
+.count span{font:600 11px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;justify-content:center}
+.chip{background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:#bcd2c4}
+h2{font:800 28px var(--disp);text-transform:uppercase;letter-spacing:.04em;margin:44px 0 14px;display:flex;align-items:center;gap:10px}
+h2:before{content:"";width:6px;height:26px;background:var(--green);border-radius:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
 .grid{display:grid;gap:12px}
 .g2{grid-template-columns:repeat(2,1fr)}
 .g4{grid-template-columns:repeat(4,1fr)}
-.g5{grid-template-columns:repeat(5,1fr)}
-@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}.g5{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.g2,.g4,.g5{grid-template-columns:1fr}}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.g2,.g4{grid-template-columns:1fr}}
 .logo{width:30px;height:30px;object-fit:contain;vertical-align:middle;flex:none}
-.logo.lg{width:44px;height:44px}.logo.sm{width:22px;height:22px}
+.logo.lg{width:44px;height:44px}.logo.sm{width:22px;height:22px}.logo.xl{width:64px;height:64px}
 .fb{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;font-weight:700;font-size:11px;vertical-align:middle;flex:none}
 .team{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 table{width:100%;border-collapse:collapse}
-th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-weight:600}
+th{font:700 12px var(--disp);text-transform:uppercase;letter-spacing:.12em;color:var(--mute);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
 td{padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}
 tr:last-child td{border-bottom:none}
 .num{text-align:right;font-variant-numeric:tabular-nums}
 .tbl-wrap{overflow-x:auto}
-.tag{display:inline-block;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600;white-space:nowrap}
+.tag{display:inline-block;border-radius:5px;padding:2px 8px;font:700 12px var(--disp);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .tag.red{background:var(--redbg);color:var(--red)}
 .tag.green{background:var(--greenbg);color:var(--green)}
 .tag.amber{background:var(--amberbg);color:var(--amber)}
-.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;min-width:90px}
-.bar>i{display:block;height:100%;background:var(--red);border-radius:99px}
-.pct{font-weight:700;font-variant-numeric:tabular-nums}
+.bar{height:9px;border-radius:99px;background:#0a1810;overflow:hidden;min-width:90px;border:1px solid var(--line)}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#ff8a3d,var(--red));border-radius:99px}
+.pct{font:800 22px var(--disp);font-variant-numeric:tabular-nums}
 .rel{display:flex;gap:14px;flex-wrap:wrap}
-.relitem{display:flex;align-items:center;gap:10px;background:var(--redbg);border-radius:12px;padding:10px 14px}
-.relitem b{color:var(--red)}
-.match{display:flex;flex-direction:column;gap:12px}
-.mrow{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.mrow .team{flex:1;min-width:0}
-.mrow .team.r{justify-content:flex-end;text-align:right}
-.vs{color:var(--mute);font-size:12px}
-.prob3{display:flex;height:8px;border-radius:99px;overflow:hidden;gap:2px}
+.relitem{display:flex;align-items:center;gap:12px;background:linear-gradient(90deg,var(--redbg),var(--card));border:1px solid #5a2020;border-left:5px solid var(--red);border-radius:10px;padding:10px 18px 10px 12px}
+.relitem b{font:800 20px var(--disp);text-transform:uppercase;letter-spacing:.04em;color:var(--red)}
+.logoBox{background:#fff;border-radius:50%;width:54px;height:54px;display:flex;align-items:center;justify-content:center;flex:none}
+.logoBox .logo{width:38px;height:38px}
+.logoBox.xl{width:84px;height:84px}.logoBox.xl .logo{width:60px;height:60px}
+.logoBox.sm{width:34px;height:34px}.logoBox.sm .logo{width:24px;height:24px}
+.score{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:center}
+.score .when{font:700 12px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
+.score .row{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.score .side{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.score .nm{font:700 15px var(--disp);text-transform:uppercase;letter-spacing:.05em}
+.score .x{font:800 28px var(--disp);color:var(--mute)}
+.prob3{display:flex;height:8px;border-radius:99px;overflow:hidden;gap:2px;margin-top:12px}
 .prob3 i{display:block;height:100%}
-.legend{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
-.need h3{display:flex;align-items:center;gap:10px;margin:0 0 4px;font-size:16px}
+.legend{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;margin-top:4px}
+.need{border-left:5px solid var(--line)}
+.need.red{border-left-color:var(--red)}.need.amber{border-left-color:var(--amber)}.need.green{border-left-color:var(--green)}
+.need h3{display:flex;align-items:center;gap:10px;margin:0 0 4px;font:800 22px var(--disp);text-transform:uppercase;letter-spacing:.04em;flex-wrap:wrap}
 .need .meta{color:var(--mute);font-size:13px;margin-bottom:10px}
 .need ul{margin:0;padding-left:18px}
 .need li{margin:5px 0}
-.pairs{display:flex;flex-direction:column;gap:10px}
-.pair{display:grid;grid-template-columns:150px 1fr 56px;align-items:center;gap:12px}
+.pairs{display:flex;flex-direction:column;gap:12px}
+.pair{display:grid;grid-template-columns:100px 1fr 70px;align-items:center;gap:12px}
 .pair .logos{display:flex;gap:4px}
+.fine{font-size:13px;color:var(--mute)}
 .sim .inputs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
 @media(max-width:900px){.sim .inputs{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.sim .inputs{grid-template-columns:1fr}}
-.sm-match{border:1px solid var(--line);border-radius:12px;padding:12px}
+.sm-match{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg2)}
 .sm-line{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0}
 .step{display:flex;align-items:center;gap:6px}
-.step button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;cursor:pointer}
-.step button:hover{border-color:var(--accent)}
-.step output{display:inline-block;min-width:22px;text-align:center;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
+.step button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;cursor:pointer}
+.step button:hover{border-color:var(--green);color:var(--green)}
+.step output{display:inline-block;min-width:24px;text-align:center;font:800 26px var(--disp);font-variant-numeric:tabular-nums}
 .quick{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
-.quick button{font-size:12px;padding:3px 8px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--mute);cursor:pointer}
-.quick button:hover{color:var(--ink);border-color:var(--accent)}
+.quick button{font-size:12px;padding:3px 8px;border-radius:7px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer}
+.quick button:hover{color:var(--ink);border-color:var(--green)}
 tr.down td{background:var(--redbg)}
-tr.up td{background:var(--greenbg)}
+tr.down td:first-child{box-shadow:inset 5px 0 0 var(--red)}
+tr.up td{background:transparent}
+tr.up td:first-child{box-shadow:inset 5px 0 0 var(--green)}
+tr.hot td:first-child{box-shadow:inset 5px 0 0 var(--red)}
+tr.mid td:first-child{box-shadow:inset 5px 0 0 var(--amber)}
+tr.cool td:first-child{box-shadow:inset 5px 0 0 var(--green)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;align-items:center}
-select{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:14px}
+select{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:14px}
 .res{display:flex;align-items:center;gap:6px;font-size:13px;white-space:nowrap}
 .rule{font-size:12px;color:var(--mute);margin-top:4px;white-space:normal;max-width:340px}
 .cnt{color:var(--mute);font-size:13px}
 .idx{color:var(--mute);font-variant-numeric:tabular-nums;width:34px}
-.fine{font-size:13px;color:var(--mute)}
 </style>
 </head>
 <body>
+<div class="hero"><div class="in">
+  <span class="kicker">Brasileirão Série A 2026 · 38ª rodada</span>
+  <h1>Quem pode <span>cair</span></h1>
+  <p class="sub">Última rodada · todos os jogos na quarta-feira, 02/12 · duas vagas no Z-4 em aberto</p>
+  <div class="heroLogos" id="heroLogos"></div>
+  <div class="count" id="count"></div>
+  <div class="chips"><span class="chip">5 clubes ameaçados</span><span class="chip">Desempate: vitórias · saldo · gols pró · confronto direto · cartões</span></div>
+</div></div>
 <div class="wrap">
-
-<h1>Última rodada: quem pode cair</h1>
-<p class="sub">Brasileirão Série A 2026 · 38ª rodada · todos os jogos na quarta-feira, 02/12</p>
-<div class="chips">
-  <span class="chip">2 vagas no Z-4 ainda abertas</span>
-  <span class="chip">5 clubes ameaçados</span>
-  <span class="chip">Desempate: vitórias · saldo · gols pró · confronto direto · cartões</span>
-</div>
 
 <h2>Já rebaixados</h2>
 <div class="rel" id="relegated"></div>
@@ -207,7 +233,7 @@ function rank(scores){
 /* ---------- relegated ---------- */
 document.getElementById('relegated').innerHTML =
   [['REM','32 pts · 19º'],['CHA','24 pts · 20º']].map(([t,s])=>
-   `<div class="relitem">${logo(t,'lg')}<div><b>${TEAMS[t].n}</b><div class="fine">${s}</div></div></div>`).join('');
+   `<div class="relitem"><span class="logoBox">${logo(t,'lg')}</span><div><b>${TEAMS[t].n}</b><div class="fine">${s}</div></div></div>`).join('');
 
 /* ---------- danger table ---------- */
 const NEXT={COR:['REM','COR',false],MIR:['GRE','MIR',false],BOT:['SAN','BOT',false],INT:['CRU','INT',false],GRE:['GRE','MIR',true]};
@@ -217,7 +243,7 @@ let h='<tr><th>Pos</th><th>Time</th><th class="num">Pts</th><th class="num">V</t
 FIVE.forEach(t=>{
   const b=BASE[t],p=DATA.prob[t]*100;
   const ptxt=p<0.1?'<0,1%':p.toFixed(1).replace('.',',')+'%';
-  h+=`<tr><td>${POS[t]}º</td><td>${team(t)}</td><td class="num"><b>${b[0]}</b></td><td class="num">${b[1]}</td><td class="num">${b[2]>0?'+'+b[2]:b[2]}</td><td class="num">${b[3]}</td>
+  h+=`<tr class="${p>=40?'hot':p>=5?'mid':'cool'}"><td>${POS[t]}º</td><td>${team(t)}</td><td class="num"><b>${b[0]}</b></td><td class="num">${b[1]}</td><td class="num">${b[2]>0?'+'+b[2]:b[2]}</td><td class="num">${b[3]}</td>
   <td>${WHERE[t]==='casa'?'em casa':'fora'} · ${logo(OPP[t],'sm')} ${TEAMS[OPP[t]].n}</td>
   <td><div style="display:flex;align-items:center;gap:10px"><div class="bar" style="flex:1"><i style="width:${Math.max(p,0.5)}%"></i></div><span class="pct">${ptxt}</span></div></td></tr>`;
 });
@@ -227,16 +253,24 @@ document.getElementById('danger').innerHTML=h;
 document.getElementById('matches').innerHTML=MATCHES.map(([hm,aw],i)=>{
   const [ph,pd,pa]=DATA.mp[i].map(x=>x*100);
   const f=x=>x.toFixed(0)+'%';
-  return `<div class="card match">
-    <div class="vs">Qua 02/12</div>
-    <div class="mrow">${team(hm)}</div>
-    <div class="mrow">${team(aw)}</div>
-    <div>
-      <div class="prob3"><i style="width:${ph}%;background:var(--accent)"></i><i style="width:${pd}%;background:var(--mute);opacity:.5"></i><i style="width:${pa}%;background:var(--amber)"></i></div>
-      <div class="legend"><span>${TEAMS[hm].n} ${f(ph)}</span><span>E ${f(pd)}</span><span>${TEAMS[aw].n} ${f(pa)}</span></div>
-    </div>
+  const side=c=>`<div class="side"><span class="logoBox xl">${logo(c,'xl')}</span><span class="nm">${TEAMS[c].n}</span></div>`;
+  return `<div class="score">
+    <div class="when">Qua 02/12</div>
+    <div class="row">${side(hm)}<span class="x">X</span>${side(aw)}</div>
+    <div class="prob3"><i style="width:${ph}%;background:var(--blue)"></i><i style="width:${pd}%;background:var(--mute);opacity:.5"></i><i style="width:${pa}%;background:var(--amber)"></i></div>
+    <div class="legend"><span>${f(ph)}</span><span>Empate ${f(pd)}</span><span>${f(pa)}</span></div>
   </div>`;
 }).join('');
+
+document.getElementById('heroLogos').innerHTML=FIVE.map(t=>`<div class="hl"><span class="ring">${logo(t,'xl')}</span>${TEAMS[t].n}</div>`).join('');
+function tick(){
+  const ms=new Date('2026-12-02T21:30:00-03:00')-new Date();
+  const el=document.getElementById('count');
+  if(ms<=0){el.innerHTML='';return}
+  const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+  el.innerHTML=[[d,'dias'],[h,'horas'],[m,'min']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
+}
+tick();setInterval(tick,30000);
 
 /* ---------- needs ---------- */
 const NEEDS={
@@ -264,7 +298,7 @@ const NEEDS={
 };
 document.getElementById('needs').innerHTML=FIVE.map(t=>{
   const n=NEEDS[t],b=BASE[t];
-  return `<div class="card need"><h3>${logo(t,'lg')}<span>${TEAMS[t].n}</span><span class="tag ${n.k}">${n.s}</span></h3>
+  return `<div class="card need ${n.k}"><h3><span class="logoBox sm">${logo(t,'sm')}</span><span>${TEAMS[t].n}</span><span class="tag ${n.k}">${n.s}</span></h3>
   <div class="meta">${POS[t]}º · ${b[0]} pts · ${WHERE[t]==='casa'?'em casa contra':'fora contra'} ${TEAMS[OPP[t]].n}</div>
   <ul>${n.li.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
 }).join('');
@@ -272,7 +306,7 @@ document.getElementById('needs').innerHTML=FIVE.map(t=>{
 /* ---------- pairs ---------- */
 document.getElementById('pairs').innerHTML=Object.entries(DATA.pairs).filter(([k,v])=>v>0.0005).map(([k,v])=>{
   const [a,b]=k.split('+');const p=v*100;
-  return `<div class="pair"><div class="logos">${logo(a)}${logo(b)}</div>
+  return `<div class="pair"><div class="logos"><span class="logoBox sm">${logo(a,'sm')}</span><span class="logoBox sm">${logo(b,'sm')}</span></div>
   <div><div class="bar"><i style="width:${Math.max(p,1)}%"></i></div><div class="fine" style="margin-top:3px">${TEAMS[a].n} e ${TEAMS[b].n}</div></div>
   <div class="pct num">${p.toFixed(1).replace('.',',')}%</div></div>`;
 }).join('');
