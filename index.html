@@ -85,6 +85,7 @@ tr:last-child td{border-bottom:none}
 .pair{display:grid;grid-template-columns:100px 1fr 70px;align-items:center;gap:12px}
 .pair .logos{display:flex;gap:4px}
 .fine{font-size:13px;color:var(--mute)}
+.meth ul{margin:0;padding-left:18px}.meth li{margin:8px 0}
 .sim .inputs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
 @media(max-width:900px){.sim .inputs{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.sim .inputs{grid-template-columns:1fr}}
@@ -156,6 +157,18 @@ select{background:var(--bg2);color:var(--ink);border:1px solid var(--line);borde
     <span class="cnt" id="cnt"></span>
   </div>
   <div class="tbl-wrap"><table id="allTable"></table></div>
+</div>
+
+<h2>Como as chances são calculadas</h2>
+<div class="card meth">
+  <ul>
+    <li><b>Simulação:</b> a rodada final é sorteada 300 mil vezes. Os gols de cada time em cada jogo seguem uma distribuição de Poisson, com a média baseada nos gols marcados e sofridos por ele e pelo adversário na temporada.</li>
+    <li><b>Mando de campo:</b> o mandante recebe um acréscimo de cerca de 18% na média de gols e o visitante um desconto de cerca de 15%.</li>
+    <li><b>O que o modelo não considera:</b> motivação, desfalques e odds do mercado. O Remo, já rebaixado, entra como um time normal.</li>
+    <li><b>Desempate:</b> em cada sorteio, a classificação usa pontos, vitórias, saldo, gols pró, confronto direto e cartões. Quando o empate é total, a simulação escolhe um dos dois, porque os cartões não são previsíveis.</li>
+    <li><b>Simulador e combinações:</b> usam os placares exatos que você digita e as mesmas regras de desempate. Nas 81 combinações, "decide no saldo" indica que o rebaixado muda conforme a margem de gols.</li>
+    <li><b>Base dos dados:</b> classificação após a 37ª rodada, com os confrontos diretos da temporada entre os cinco clubes.</li>
+  </ul>
 </div>
 
 </div>
